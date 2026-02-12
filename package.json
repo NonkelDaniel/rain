@@ -1,0 +1,11 @@
+{
+  "name": "rain",
+  "version": "1.0.0",
+  "description": "A smooth terminal animation of falling raindrops using Unicode characters",
+  "main": "rain.js",
+  "scripts": {
+    "start": "node rain.js"
+  },
+  "keywords": ["terminal", "animation", "rain", "cli", "unicode"],
+  "license": "MIT"
+}
